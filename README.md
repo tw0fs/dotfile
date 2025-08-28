@@ -1,1 +1,1 @@
-# dotfile
+# dotfiles for my Arch Linux
