@@ -184,14 +184,14 @@ prompt = "{0}@{1}: ".format(os.environ["USER"], socket.gethostname())
 
 ## Default widget settings
 widget_defaults = dict(
-    font="UbuntuMono Nerd Font Mono",
-    fontsize = 12,
+    font="JetBrainsMono Nerd Font",
+    fontsize = 11,
     padding = 2,
     background = colors[0],
     foreground = colors[1]
 )
 extension_defaults = widget_defaults.copy()
-icon_size=20
+icon_size=14
 def init_widgets_list():
     widgets_list = [
             widget.Sep(
